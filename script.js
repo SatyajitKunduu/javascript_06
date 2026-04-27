@@ -44,7 +44,7 @@ const arrowsum = (a, b) => {
 };
 arrowsum(2, 2);
 
-//👉CREATE A FUNCTION USING THE FUNCTION KEYWORD THAT TAKES A STRING AS AN ARGUMENT & RETURNS THE NUMBER OF VOWELS IN THE STRING.
+//👉question: CREATE A FUNCTION USING THE FUNCTION KEYWORD THAT TAKES A STRING AS AN ARGUMENT & RETURNS THE NUMBER OF VOWELS IN THE STRING.
 
 function countvowels(str) {
   let count = 0;
@@ -62,7 +62,7 @@ function countvowels(str) {
   return count;
 }
 
-//👉CREATE A ARROW FUNCTION TO PERFORM THE SAME TASK.
+//👉question: CREATE A ARROW FUNCTION TO PERFORM THE SAME TASK.
 
 const counvow = (str) => {
     let count = 0;
@@ -86,7 +86,7 @@ const counvow = (str) => {
     console.log(val.toUpperCase(),idx,arr);
     });
 
-//👉FOR A GIVEN ARRAY OF NUMBERS,PRINT THE SQUARE OF EACH VALUE USING THE FOREACH LOOP:
+//👉QUESTION: FOR A GIVEN ARRAY OF NUMBERS,PRINT THE SQUARE OF EACH VALUE USING THE FOREACH LOOP:
 
 let arrnum=[11,22,33,44,55];
 arrnum.forEach((val) => {
