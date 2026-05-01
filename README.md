@@ -1,4 +1,4 @@
-java script part 04
+java script part 06
 <br>CONTENTS:
 
 <br>FUNCTION AND METHODS
